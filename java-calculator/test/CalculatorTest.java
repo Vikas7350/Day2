@@ -20,7 +20,6 @@ public class CalculatorTest {
             Calculator.divide(1, 0);
             throw new AssertionError("division by zero should fail");
         } catch (IllegalArgumentException expected) {
-            // Expected: division by zero is rejected.
         }
     }
 }
